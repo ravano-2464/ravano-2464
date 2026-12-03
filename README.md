@@ -214,8 +214,8 @@ From architecture design to deployment pipelines, I prioritize clean boundaries,
 <!-- RECENT_REPOS:START -->
 | Repository | Main Language | Last Update |
 |---|---|---|
-| [Circle_Apps-Frontend](https://github.com/ravano-2464/Circle_Apps-Frontend) | TypeScript | 2 December 2026 |
-| [Circle_Apps-Backend](https://github.com/ravano-2464/Circle_Apps-Backend) | TypeScript | 2 December 2026 |
+| [Circle_Apps-Frontend](https://github.com/ravano-2464/Circle_Apps-Frontend) | TypeScript | 3 December 2026 |
+| [Circle_Apps-Backend](https://github.com/ravano-2464/Circle_Apps-Backend) | TypeScript | 3 December 2026 |
 | [teraplay](https://github.com/ravano-2464/teraplay) | TypeScript | 16 November 2026 |
 | [Wifi-Sentinel](https://github.com/ravano-2464/Wifi-Sentinel) | JavaScript | 10 September 2026 |
 | [Luraph-Script-Analyzer](https://github.com/ravano-2464/Luraph-Script-Analyzer) | TypeScript | 26 August 2026 |
